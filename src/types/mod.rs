@@ -248,6 +248,9 @@ pub enum EntryType {
     /// A prior publication of the same item.
     #[serde(alias = "Original")]
     Original,
+    /// A standard, like an RFC.
+    #[serde(alias = "Standard")]
+    Standard,
 }
 
 impl EntryType {
